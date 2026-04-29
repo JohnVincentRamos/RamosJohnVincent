@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dan Ramos — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f4f6fb;
+      color: #1a1a2e;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    a { color: #1a3a6b; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* NAV */
+    nav {
+      background: #0d2257;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+
+    .nav-links { display: flex; gap: 1.5rem; }
+    .nav-links a { color: #c0cde8; font-size: 14px; }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+
+    /* LAYOUT */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    section { margin-bottom: 3rem; }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #0d2257;
+      border-bottom: 2px solid #0d2257;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.2rem;
+      display: inline-block;
+    }
+
+    /* HERO */
+    .hero { margin-bottom: 2.5rem; }
+    .hero h1 { font-size: 2rem; font-weight: 700; color: #0d2257; margin-bottom: 0.3rem; }
+    .hero .tagline { color: #3b5ea6; font-size: 1rem; font-weight: 500; margin-bottom: 0.8rem; }
+    .hero p { color: #444; max-width: 580px; }
+
+    .hero-buttons { margin-top: 1.2rem; display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+    .btn {
+      padding: 0.5rem 1.3rem;
+      font-size: 14px;
+      font-family: 'Inter', sans-serif;
+      border-radius: 4px;
+      cursor: pointer;
+      border: none;
+      display: inline-block;
+    }
+    .btn-primary { background: #0d2257; color: #fff; }
+    .btn-primary:hover { background: #1a3a6b; text-decoration: none; }
+    .btn-outline { background: #fff; color: #0d2257; border: 1px solid #0d2257; }
+    .btn-outline:hover { background: #e8edf8; text-decoration: none; }
+
+    /* ABOUT */
+    .about-box {
+      background: #fff;
+      border: 1px solid #d0d9ec;
+      border-left: 4px solid #0d2257;
+      padding: 1.4rem 1.6rem;
+      border-radius: 4px;
+      color: #444;
+    }
+    .about-box p { margin-bottom: 0.6rem; }
+    .about-box p:last-child { margin-bottom: 0; }
+
+    /* SKILLS */
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skill {
+      background: #e0e8f7;
+      color: #0d2257;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 5px 14px;
+      border-radius: 20px;
+      border: 1px solid #b3c3e0;
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .project-card {
+      background: #fff;
+      border: 1px solid #d0d9ec;
+      border-top: 3px solid #0d2257;
+      border-radius: 4px;
+      padding: 1.2rem 1.4rem;
+    }
+
+    .project-card h3 { color: #0d2257; font-size: 0.95rem; margin-bottom: 0.4rem; }
+    .project-card p { font-size: 13px; color: #555; margin-bottom: 0.8rem; }
+
+    .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .project-tag {
+      font-size: 11px;
+      background: #f0f4fb;
+      color: #3b5ea6;
+      border: 1px solid #c0d0e8;
+      padding: 2px 9px;
+      border-radius: 12px;
+    }
+
+    /* CONTACT */
+    .contact-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+    .contact-list li { display: flex; align-items: center; gap: 0.6rem; color: #333; font-size: 14px; }
+    .contact-list .label { font-weight: 600; color: #0d2257; min-width: 80px; }
+
+    /* FOOTER */
+    footer {
+      background: #0d2257;
+      color: #8fa5cc;
+      text-align: center;
+      padding: 1.2rem;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .projects-grid { grid-template-columns: 1fr; }
+      nav { flex-direction: column; gap: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <span class="nav-name">My Student Portfolio</span>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Hi, I'm John Vincent</h1>
+      <p class="tagline">Beginner Developer · Student</p>
+      <p>Welcome to my personal portfolio! I'm just starting my journey in coding and excited to learn and build new things every day.</p>
+      <div class="hero-buttons">
+<a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-box">
+        <p>I'm John Vincent, an IT student who recently started learning how to code. I'm currently exploring the basics of programming — things like building simple apps, understanding logic, and getting comfortable with Java and HTML/CSS.</p>
+        <p>I don't have a lot of experience yet, but I'm eager to grow. Every project I work on teaches me something new, and I enjoy the challenge of figuring things out step by step.</p>
+        <p>Outside of coding, I love playing online games and basketball. I'm excited about where this journey takes me!</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills & Interests</h2>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">Java (Beginner)</span>
+        <span class="skill">Java Swing</span>
+        <span class="skill">Problem Solving</span>
+        <span class="skill">🎮 Playing Online Games</span>
+        <span class="skill">🏀 Basketball</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><span class="label">Email:</span> jofe.ramos.au@phinmaed.com</li>
+        <li><span class="label">GitHub:</span> <a href="https://github.com/JohnVincentRamos">My GitHub</a></li>
+        <li><span class="label">Location:</span> Philippines</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy;Student Portfolio.
+  </footer>
+
+</body>
+</html>
